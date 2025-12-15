@@ -1,0 +1,10 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="90" fill="white"/>
+  
+  <!-- Blue L-shaped sail design -->
+  <path d="M70 45 L70 150 L90 150 L90 75 L140 145 L155 130 L100 65 L100 45 Z" fill="#4A90D9"/>
+  
+  <!-- Red diagonal accent stroke -->
+  <path d="M55 40 L60 55 L130 160 L145 150 L70 40 Z" fill="#E85A5A"/>
+</svg>
