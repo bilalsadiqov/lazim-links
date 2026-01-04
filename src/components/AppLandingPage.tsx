@@ -41,9 +41,9 @@ const styles = {
     titleMarginBottom: 32,
     gapBetweenSections: 20,
     gapBetweenButtons: 20,
-    socialLinksMarginTop: 40,
+    socialLinksMarginTop: 0,
     socialLinksGap: 24,
-    switchLinkMarginTop: 32,
+    switchLinkMarginTop: 0,
     footerPaddingBottom: 24,
     footerPaddingTop: 8,
   },
@@ -55,7 +55,7 @@ const styles = {
     logoImage: { width: 96, height: 96 },
     logoImageMd: { width: 112, height: 112 },
     storeButtonsMaxWidth: 320,
-    storeButtonsHeight: 120,
+    storeButtonsHeight: 200,
     storeIcon: { width: 48, height: 48 },
     socialIcon: { width: 44, height: 44 },
     socialIconInner: { width: 36, height: 36 },
@@ -206,6 +206,30 @@ export default function AppLandingPage({
               </svg>
             </div>
             <span style={pageStyles.storeButtonText}>Play Store</span>
+          </a>
+        </div>
+
+        {/* Contact Information */}
+        <div className="animate-fade-in-up opacity-0 delay-350" style={pageStyles.contactSection}>
+          {/* Phone */}
+          <a href="tel:+994505977067" style={pageStyles.contactItem}>
+            <div style={pageStyles.contactIcon}>
+              <svg viewBox="0 0 24 24" fill="none" style={{ width: 20, height: 20 }}>
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+              </svg>
+            </div>
+            <span style={pageStyles.contactText}>+994 50 597 70 67</span>
+          </a>
+
+          {/* Email */}
+          <a href="mailto:info@lazimservice.com" style={pageStyles.contactItem}>
+            <div style={pageStyles.contactIcon}>
+              <svg viewBox="0 0 24 24" fill="none" style={{ width: 20, height: 20 }}>
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                <path d="M22 6l-10 7L2 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+              </svg>
+            </div>
+            <span style={pageStyles.contactText}>info@lazimservice.com</span>
           </a>
         </div>
 
@@ -377,6 +401,38 @@ const pageStyles: Record<string, React.CSSProperties> = {
   storeButtonText: {
     fontSize: styles.typography.buttonTextSize,
     fontWeight: styles.typography.buttonTextWeight,
+    color: styles.colors.textPrimary,
+  },
+
+  contactSection: {
+    display: "flex",
+    flexDirection: "column",
+    alignItems: "center",
+    gap: 12,
+    width: "100%",
+    maxWidth: 320,
+  },
+
+  contactItem: {
+    display: "flex",
+    alignItems: "center",
+    gap: 10,
+    textDecoration: "none",
+    color: styles.colors.textPrimary,
+    padding: "8px 0",
+    transition: styles.transitions.fast,
+  },
+
+  contactIcon: {
+    color: styles.colors.textSecondary,
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "center",
+  },
+
+  contactText: {
+    fontSize: "0.95rem",
+    fontWeight: 500,
     color: styles.colors.textPrimary,
   },
 
